@@ -204,7 +204,7 @@ Publish the website in the LocalHost.
 
 
 ## OUTPUT:
-<img[bootscrap screenshot.png](<bootscrap screenshot.png>)
+<img width="1916" height="907" alt="bootscrap screenshot" src="https://github.com/user-attachments/assets/f6c0057a-35ac-458b-81c9-320c8d8fd883" />
 
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
